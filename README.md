@@ -62,3 +62,24 @@ The same records are available in `exam-facts.csv` and `exam-facts.json`. A dash
 ## Attribution
 
 The dataset compilation is available under Creative Commons Attribution 4.0 International. Credit **AIandLife Exam Dates and Fees**, link to the relevant Details / Practice page above, and indicate changes when reusing the data.
+
+## Who accepts which English test?
+
+The comparison pages include the applicable score table, date window and practice links.
+
+| Destination | Registration or visa | Accepted options in this comparison | Requirements / Practice |
+| --- | --- | --- | --- |
+| United Kingdom | NMC nurse or midwife | OET, IELTS Academic | [Details and practice](https://oetace.com/oet/vs-ielts-for-nurses) |
+| United Kingdom | GMC doctor / PLAB | OET, IELTS Academic | [Details and practice](https://oetace.com/oet/vs-ielts-for-doctors) |
+| Ireland | NMBI nurse or midwife | OET, IELTS Academic | [Details and practice](https://oetace.com/requirements/nmbi) |
+| Ireland | CORU allied health | OET, IELTS Academic, Cambridge C1 Advanced | [Details and practice](https://oetace.com/requirements/coru) |
+| New Zealand | Nursing Council (NCNZ) nurse | OET, IELTS Academic | [Details and practice](https://oetace.com/oet/score/nurses-new-zealand) |
+| Australia | Ahpra doctor | OET, IELTS Academic, PTE Academic, TOEFL iBT, Cambridge C1 Advanced, Cambridge C2 Proficiency | [Details and practice](https://oetace.com/requirements/ahpra-other?route=au-ahpra) |
+| United States | ECFMG 2027 Pathways doctor | OET | [Details and practice](https://oetace.com/requirements/ecfmg) |
+| United States | VisaScreen registered nurse | OET, IELTS, PTE Academic, TOEFL iBT, Michigan English Test, Cambridge B2 First / C1 Advanced / C2 Proficiency | [Details and practice](https://oetace.com/requirements/hrsa-visascreen) |
+| United Arab Emirates | DHA Dubai nurse | OET, IELTS, TOEFL, Cambridge Assessment English | [Details and practice](https://oetace.com/exam-selector?route=ae-dha) |
+| Canada | IRCC Express Entry | CELPIP-General, IELTS General Training, PTE Core | [Details and practice](https://realpte.com/pte-core/vs-celpip) |
+| Australia | Skilled visa English points | PTE Academic, IELTS Academic, IELTS General Training, OET, CELPIP-General, Cambridge C1 Advanced, LANGUAGECERT Academic, Michigan English Test, TOEFL iBT | [Details and practice](https://realpte.com/pte-score-for-australia) |
+| Australia | Subclass 500 student visa | PTE Academic, IELTS Academic, IELTS General Training, CELPIP-General, Cambridge C1 Advanced, LANGUAGECERT Academic, Michigan English Test, OET, TOEFL iBT | [Details and practice](https://realpte.com/pte-score-for-australia-student-visa) |
+| Australia | Subclass 485 temporary graduate visa | PTE Academic, IELTS Academic, IELTS General Training, OET, CELPIP-General, LANGUAGECERT Academic, Michigan English Test, TOEFL iBT | [Details and practice](https://realpte.com/pte-vs-ielts-485-visa) |
+| Australia | NAATI community language points | NAATI CCL | [Details and practice](https://naaticcl.com/guide/naati-test-types-and-fees/) |
