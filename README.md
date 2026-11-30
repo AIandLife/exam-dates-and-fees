@@ -83,3 +83,10 @@ The comparison pages include the applicable score table, date window and practic
 | Australia | Subclass 500 student visa | PTE Academic, IELTS Academic, IELTS General Training, CELPIP-General, Cambridge C1 Advanced, LANGUAGECERT Academic, Michigan English Test, OET, TOEFL iBT | [Details and practice](https://realpte.com/pte-score-for-australia-student-visa) |
 | Australia | Subclass 485 temporary graduate visa | PTE Academic, IELTS Academic, IELTS General Training, OET, CELPIP-General, LANGUAGECERT Academic, Michigan English Test, TOEFL iBT | [Details and practice](https://realpte.com/pte-vs-ielts-485-visa) |
 | Australia | NAATI community language points | NAATI CCL | [Details and practice](https://naaticcl.com/guide/naati-test-types-and-fees/) |
+
+## U.S. VisaScreen English tests for nurses trained in Kenya and Ghana
+
+| Country | Local test city | PTE Academic | OET Nursing |
+| --- | --- | --- | --- |
+| Kenya | Nairobi | [RealPTE](https://realpte.com/kenyan-nurses-pte-visascreen) | [OETAce](https://oetace.com/kenyan-nurses-oet-visascreen) |
+| Ghana | Accra | [RealPTE](https://realpte.com/ghanaian-nurses-pte-visascreen) | [OETAce](https://oetace.com/ghanaian-nurses-oet-visascreen) |
