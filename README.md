@@ -58,6 +58,7 @@ The same records are available in `exam-facts.csv` and `exam-facts.json`. A dash
 | JLPT N1–N5 | Overseas sites | Local host sets fees | Varies by test site | Both overall and sectional thresholds apply | Check your local host | 2026-11-30 | [Details / Practice](https://jlptmock.com/jlpt-test-dates-and-fees) |
 | NCLEX | US or Australia licensure | USD 200 | Appointment after Authorization to Test | RN: 0.00 logits. PN where offered: -0.18 logits | Allow up to 6 weeks for official results from your regulator | 2026-11-30 | [Details / Practice](https://nclexmock.com/nclex-fees-and-dates) |
 | NCLEX | Canada licensure | CAD 360, local taxes excluded | Appointment after Authorization to Test | RN: 0.00 logits | Allow up to 6 weeks for official results from your regulator | 2026-11-30 | [Details / Practice](https://nclexmock.com/nclex-fees-and-dates) |
+| CELBAN | Canada · nursing registration | CAD 425 | By appointment. Complete speaking and computer testing within 14 days of each other. | Common RN minimums L9 / R8 / W7 / S8. Check your regulator. | Within 15 business days after both appointments | 2026-11-30 | [Details / Practice](https://oetace.com/celban) |
 
 ## Attribution
 
@@ -83,6 +84,7 @@ The comparison pages include the applicable score table, date window and practic
 | Australia | Subclass 500 student visa | PTE Academic, IELTS Academic, IELTS General Training, CELPIP-General, Cambridge C1 Advanced, LANGUAGECERT Academic, Michigan English Test, OET, TOEFL iBT | [Details and practice](https://realpte.com/pte-score-for-australia-student-visa) |
 | Australia | Subclass 485 temporary graduate visa | PTE Academic, IELTS Academic, IELTS General Training, OET, CELPIP-General, LANGUAGECERT Academic, Michigan English Test, TOEFL iBT | [Details and practice](https://realpte.com/pte-vs-ielts-485-visa) |
 | Australia | NAATI community language points | NAATI CCL | [Details and practice](https://naaticcl.com/guide/naati-test-types-and-fees/) |
+| Canada | Registered nurse (RN) licensing | CELBAN, IELTS Academic, OET, PTE Academic, IELTS General Training, CELPIP-General | [Details and practice](https://oetace.com/celban) |
 
 ## U.S. VisaScreen English tests for nurses trained in Kenya and Ghana
 

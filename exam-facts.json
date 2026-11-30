@@ -601,6 +601,18 @@
       "change": "CAD 570 from 1 February 2027",
       "checked_on": "2026-11-30",
       "details_practice": "https://nclexmock.com/nclex-fees-and-dates"
+    },
+    {
+      "exam": "CELBAN",
+      "market": "Canada · nursing registration",
+      "fee": "CAD 425",
+      "next_session": "By appointment. Complete speaking and computer testing within 14 days of each other.",
+      "passing": "Common RN minimums L9 / R8 / W7 / S8. Check your regulator.",
+      "results": "Within 15 business days after both appointments",
+      "policy": "Two appointments, booked separately",
+      "change": "",
+      "checked_on": "2026-11-30",
+      "details_practice": "https://oetace.com/celban"
     }
   ]
 }
