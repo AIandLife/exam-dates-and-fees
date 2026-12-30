@@ -1,6 +1,6 @@
 {
   "license": "CC BY 4.0",
-  "data_as_of": "2026-11-30",
+  "data_as_of": "2026-12-31",
   "rows": [
     {
       "exam": "OET on Computer or OET@Home",
@@ -11,19 +11,19 @@
       "results": "As early as 48 hours. 95% within 6 calendar days",
       "policy": "Refund depends on cancellation timing",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-31",
       "details_practice": "https://oetace.com/oet/test-dates"
     },
     {
       "exam": "OET on Paper",
       "market": "Global paper calendar",
       "fee": "AUD 587",
-      "next_session": "23 Jan 2027, booking closes 30 December 2026",
+      "next_session": "30 Jan 2027, booking closes 06 January 2027",
       "passing": "Set by the regulator",
-      "results": "Scheduled for 09 February 2027 for this sitting",
+      "results": "Scheduled for 16 February 2027 for this sitting",
       "policy": "Check cancellation terms before payment",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-31",
       "details_practice": "https://oetace.com/oet/test-dates"
     },
     {
@@ -33,9 +33,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): AUD 249.50.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -45,9 +45,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): INR 9,450.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -57,9 +57,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): USD 124.30.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -69,9 +69,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): USD 120.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -81,9 +81,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): USD 110.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -93,9 +93,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): USD 115.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -105,9 +105,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): USD 120.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -117,9 +117,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): USD 111.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -129,9 +129,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): NZD 252.50.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -141,9 +141,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): AED 760.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -153,9 +153,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): GBP 115.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -165,9 +165,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): CAD 180.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -177,9 +177,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): CAD 180.00.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -189,9 +189,9 @@
       "next_session": "Live centre availability",
       "passing": "Set by the receiving institution or authority",
       "results": "Typically 2 days",
-      "policy": "Full refund more than 14 full calendar days before the test. Intermediate window: 50%.",
+      "policy": "Estimated refund with 7–14 full days left (excluding day 7): USD 137.50.",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://realpte.com/pte-exam-fee"
     },
     {
@@ -227,7 +227,7 @@
       "results": "Usually emailed in 4–6 weeks",
       "policy": "Cancellation and transfer run through myNAATI",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://naaticcl.com/naati-ccl-test-dates"
     },
     {
@@ -352,7 +352,7 @@
     },
     {
       "exam": "2025 civics test",
-      "market": "N-400 filed from 20 October 2025",
+      "market": "N-400 filed on or after October 20, 2025",
       "fee": "USD 710 online / USD 760 paper, standard N-400 filing",
       "next_session": "USCIS interview notice",
       "passing": "12 of up to 20 questions",
@@ -360,11 +360,11 @@
       "policy": "Check the notice to request a new interview",
       "change": "",
       "checked_on": "2026-11-30",
-      "details_practice": "https://citizenmock.com/civics-test-2025-vs-2008"
+      "details_practice": "https://citizenmock.com/guide/civics-test-2025-vs-2008"
     },
     {
       "exam": "2008 civics test",
-      "market": "N-400 filed before 20 October 2025",
+      "market": "N-400 filed before October 20, 2025",
       "fee": "Application fees depend on filing circumstances",
       "next_session": "USCIS interview notice",
       "passing": "6 of up to 10 questions",
@@ -372,7 +372,7 @@
       "policy": "Check your notice",
       "change": "Reduced N-400 filing fee of USD 380 if eligible",
       "checked_on": "2026-11-30",
-      "details_practice": "https://citizenmock.com/civics-test-2025-vs-2008"
+      "details_practice": "https://citizenmock.com/guide/civics-test-2025-vs-2008"
     },
     {
       "exam": "CILS B1 cittadinanza",
@@ -383,19 +383,31 @@
       "results": "Segui gli avvisi del centro",
       "policy": "Verifica le condizioni con il centro",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-25",
       "details_practice": "https://b1cittadinanza.com/cittadinanza/date-esame-2026"
     },
     {
       "exam": "CILS B1 cittadinanza",
-      "market": "Calendario 2026 CILS",
-      "fee": "Dipende dal centro",
-      "next_session": "3 dicembre 2026, iscrizioni concluse",
+      "market": "Altri centri d’esame CILS",
+      "fee": "EUR 100, in Italia e all’estero",
+      "next_session": "Calendario CILS 2027 (Palermo): 8 aprile, 10 giugno, 22 luglio, 21 ottobre, 2 dicembre",
       "passing": "B1 cittadinanza secondo il regolamento CILS",
       "results": "Segui gli avvisi del centro",
       "policy": "Verifica le condizioni con il centro",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-25",
+      "details_practice": "https://b1cittadinanza.com/cittadinanza/date-esame-2026"
+    },
+    {
+      "exam": "CELI, PLIDA, CERT.IT",
+      "market": "Altri enti certificatori",
+      "fee": "Dipende dall’ente",
+      "next_session": "Calendario pubblicato da ciascun ente",
+      "passing": "Secondo il regolamento dell’ente",
+      "results": "Segui gli avvisi dell’ente",
+      "policy": "Verifica le condizioni con l’ente",
+      "change": "",
+      "checked_on": "2026-12-25",
       "details_practice": "https://b1cittadinanza.com/cittadinanza/date-esame-2026"
     },
     {
@@ -558,12 +570,12 @@
       "exam": "JLPT N1–N5",
       "market": "Japan, December sitting",
       "fee": "JPY 7,500",
-      "next_session": "6 December 2026, registration closed",
+      "next_session": "2027 Japan dates not yet published (last sitting 6 December 2026)",
       "passing": "Both overall and sectional thresholds apply",
       "results": "Paper notifications scheduled for late February 2027 in Japan",
       "policy": "See the host’s application rules",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://jlptmock.com/jlpt-test-dates-and-fees"
     },
     {
@@ -575,7 +587,7 @@
       "results": "Check your local host",
       "policy": "Local host conditions",
       "change": "",
-      "checked_on": "2026-11-30",
+      "checked_on": "2026-12-07",
       "details_practice": "https://jlptmock.com/jlpt-test-dates-and-fees"
     },
     {
